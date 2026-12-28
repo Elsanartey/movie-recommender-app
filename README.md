@@ -2,7 +2,7 @@
 
 A movie recommender built for **CineVault**, a fictional subscription streaming platform. It compares three approaches (popularity-based, content-based and item-based collaborative filtering) and runs as an interactive **Streamlit app**: pick a movie and get 10 recommendations.
 
-**🔗 Live app:** [ADD YOUR STREAMLIT LINK HERE]
+**🔗 Live app:** https://cinevault-recommender.streamlit.app
 **🎥 Video walkthrough:** [ADD YOUR VIDEO LINK HERE]
 
 ---
