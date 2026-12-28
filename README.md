@@ -4,7 +4,7 @@ A movie recommender built for **CineVault**, a fictional subscription streaming 
 
 **🔗 Live app:** https://cinevault-recommender.streamlit.app
 
-**🎥 Video walkthrough:** [ADD YOUR VIDEO LINK HERE]
+
 
 ---
 
